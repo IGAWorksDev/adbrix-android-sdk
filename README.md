@@ -15,8 +15,9 @@ Adbrix Android SDK collects data on app installs and events to attribute them to
 
 ### 🔗 Dependencies
 
-- [`com.android.installreferrer:installreferrer`](https://developer.android.com/google/play/installreferrer/library)
-- [`com.google.android.gms:play-services-ads-identifier`](https://support.google.com/googleplay/android-developer/answer/6048248)
+- [`com.android.installreferrer:installreferrer`](https://mvnrepository.com/artifact/com.android.installreferrer/installreferrer)
+- [`com.google.android.gms:play-services-ads-identifier`](https://mvnrepository.com/artifact/com.google.android.gms/play-services-ads-identifier)
+- [`com.google.android.gms:play-services-appset`](https://mvnrepository.com/artifact/com.google.android.gms/play-services-appset)
 
 ### 🗄️ Changelog
 
