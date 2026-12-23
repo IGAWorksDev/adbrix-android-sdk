@@ -9,6 +9,16 @@
 
 
 
+
+## 4.2.0 (2026-12-23)
+
+##### Added
+- Added an API to retrieve the device ID
+    - `AdbrixProperties.getDeviceId(AdbrixDeviceIdListener)`
+
+##### Enhancement
+- Improved SDK initialization stability
+- Improved the stability of event transmission and deferred deep link handling
 ## 4.1.1 (2026-11-26)
 
 ##### Security
@@ -139,6 +149,16 @@
 
 
 
+
+## 4.2.0 (2026-12-23)
+
+##### 추가됨
+- 디바이스 ID 조회 API 추가
+    - `AdbrixProperties.getDeviceId(AdbrixDeviceIdListener)`
+
+##### 개선
+- SDK 초기화 안정성 개선
+- 이벤트 전송 및 디퍼드 딥링크 처리 안정성 개선
 ## 4.1.1 (2026-11-26)
 
 ##### 보안
